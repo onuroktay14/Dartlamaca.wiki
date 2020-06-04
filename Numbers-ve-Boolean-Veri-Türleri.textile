@@ -24,3 +24,14 @@ main(List<Sting> args) {
 debug: olarak ekranda "32" değeri görünür.
 
 ------------------------------------------------------------------------------------------------------------
+
+Devam ediyoruz bu sefer Numbers değerini kullanarak bir Örnek yapacağım;
+
+main(List<String> args{
+ num sicaklik = 24,2;
+ print(sicaklik);
+}
+***
+debug : ekrana sıcaklık değeri olarak 24,2 değeri gelir.
+
+------------------------------------------------------------------------------------------------------------
