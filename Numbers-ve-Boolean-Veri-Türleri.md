@@ -13,10 +13,10 @@ boolenan = true/false değerleri alır.
 
 Bir değişken tanımlamak istiyorsak, ilk olarak bu değişkenin "Türü" belirlenir. Örneğin ;
 
-main(List>String> args){
-    int yas = 32 ;
-    print(yas);
-}
+_main(List>String> args){_
+    _int yas = 32 ;_
+    _print(yas);_
+_}_
 
 debug: olarak ekranda "32" değeri görünür.
 
