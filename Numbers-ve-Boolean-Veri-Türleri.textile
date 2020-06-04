@@ -15,8 +15,10 @@ Bir değişken tanımlamak istiyorsak, ilk olarak bu değişkenin "Türü" belir
 
 _main(List>String> args){_
     _int yas = 32 ;_
-    _print(yas);_
-_}_
+    _print(yas);
+}
+
+***
 
 debug: olarak ekranda "32" değeri görünür.
 
