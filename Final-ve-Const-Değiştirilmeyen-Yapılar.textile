@@ -1,0 +1,7 @@
+Bazı durumlarda atadığımız değerlerin aslında değişmemesini isteriz. Eğer değişmeyecek bir Atama yapacaksak Final değişkenini kullanırız.
+
+Nasıl kullanılır;
+
+main(List<String>args) {
+final String sehirAdi = "Bolu";
+}
