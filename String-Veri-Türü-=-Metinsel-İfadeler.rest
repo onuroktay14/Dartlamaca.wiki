@@ -9,6 +9,4 @@ main(List<String> args{
 
 debug : metinselifade olarak çıkacaktır.
 
-
-
 ***
