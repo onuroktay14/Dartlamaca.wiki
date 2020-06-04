@@ -1,0 +1,16 @@
+Dart programlama dilinde METİNSEL ifadeleri kullanmak istiyorsak, String Veri türünden faydalanmamız gerekiyor.
+
+ÖRNEĞİN ;
+
+main(List<String> args){
+    String isim = "onur";
+    String soyisim = "oktay";
+    
+    print("$isim $soyisim");
+}
+
+debug : isim soyisim olarak çıkacaktır.
+
+NOT: burada $ ifadesi Interpolation değerinden gelmektedir.
+
+***
